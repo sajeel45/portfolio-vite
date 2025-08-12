@@ -1,0 +1,226 @@
+// ==========================================
+// Education Section Styles - Purple Theme
+// ==========================================
+
+.education-section {
+  background-color: var(--surface-color);
+  position: relative;
+
+  .section-header {
+    .section-title {
+      font-size: 2.5rem;
+      font-weight: $font-weight-bold;
+      background: $gradient-primary;
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+      margin-bottom: $spacer-md;
+    }
+
+    .section-subtitle {
+      font-size: 1.25rem;
+      color: var(--text-secondary);
+      max-width: 600px;
+      margin: 0 auto;
+    }
+  }
+
+  .education-timeline {
+    position: relative;
+    
+    &::before {
+      content: '';
+      position: absolute;
+      left: 50%;
+      top: 0;
+      bottom: 0;
+      width: 3px;
+      background: $gradient-primary;
+      transform: translateX(-50%);
+      
+      @media (max-width: $breakpoint-md) {
+        left: 30px;
+      }
+    }
+  }
+
+  .education-item {
+    position: relative;
+    margin-bottom: $spacer-xl;
+    
+    &.left .education-content {
+      margin-right: 50%;
+      padding-right: $spacer-xl;
+      
+      @media (max-width: $breakpoint-md) {
+        margin-right: 0;
+        margin-left: 60px;
+        padding-right: 0;
+      }
+    }
+    
+    &.right .education-content {
+      margin-left: 50%;
+      padding-left: $spacer-xl;
+      
+      @media (max-width: $breakpoint-md) {
+        margin-left: 60px;
+        padding-left: 0;
+      }
+    }
+
+    .timeline-dot {
+      position: absolute;
+      left: 50%;
+      top: 30px;
+      width: 20px;
+      height: 20px;
+      background: $gradient-primary;
+      border: 4px solid var(--card-color);
+      border-radius: 50%;
+      transform: translateX(-50%);
+      box-shadow: $box-shadow-purple;
+      z-index: 2;
+      
+      @media (max-width: $breakpoint-md) {
+        left: 30px;
+      }
+    }
+  }
+
+  .education-card {
+    background: var(--card-color);
+    border-radius: $border-radius-lg;
+    box-shadow: $box-shadow;
+    overflow: hidden;
+    transition: $transition-base;
+    border: 1px solid var(--border-color);
+
+    &:hover {
+      transform: translateY(-5px);
+      box-shadow: $box-shadow-purple-lg;
+    }
+
+    .card-header {
+      background: $gradient-primary;
+      color: white;
+      padding: $spacer-lg;
+      
+      .degree-title {
+        font-size: 1.25rem;
+        font-weight: $font-weight-bold;
+        margin-bottom: $spacer-xs;
+      }
+      
+      .institution-name {
+        font-size: 1.1rem;
+        font-weight: $font-weight-medium;
+        margin-bottom: $spacer-sm;
+        opacity: 0.95;
+      }
+      
+      .period-badge {
+        display: inline-block;
+        background-color: rgba(255, 255, 255, 0.2);
+        padding: $spacer-xs $spacer-sm;
+        border-radius: $border-radius;
+        font-size: 0.9rem;
+        font-weight: $font-weight-medium;
+        border: 1px solid rgba(255, 255, 255, 0.3);
+      }
+    }
+
+    .card-body {
+      padding: $spacer-lg;
+      
+      .description {
+        color: var(--text-secondary);
+        margin-bottom: $spacer-md;
+        line-height: 1.6;
+      }
+      
+      .gpa-section {
+        color: $brand-primary;
+        font-size: 1.1rem;
+        font-weight: $font-weight-semibold;
+      }
+      
+      .achievements {
+        h6 {
+          color: var(--accent-color);
+          font-weight: $font-weight-semibold;
+          margin-bottom: $spacer-sm;
+        }
+        
+        ul {
+          list-style: none;
+          padding: 0;
+          margin: 0;
+          
+          li {
+            position: relative;
+            padding-left: $spacer-lg;
+            margin-bottom: $spacer-xs;
+            color: var(--text-secondary);
+            line-height: 1.5;
+            
+            &::before {
+              content: '✓';
+              position: absolute;
+              left: 0;
+              color: $success-color;
+              font-weight: bold;
+              font-size: 1.1rem;
+            }
+          }
+        }
+      }
+    }
+  }
+}
+
+// Dark theme adjustments
+.dark-theme {
+  .education-section {
+    .section-header .section-title {
+      background: $gradient-accent;
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+    
+    .education-card {
+      background-color: var(--card-color);
+      border-color: var(--border-color);
+      
+      &:hover {
+        box-shadow: $box-shadow-dark-lg;
+      }
+      
+      .card-body {
+        .description {
+          color: var(--text-secondary);
+        }
+        
+        .gpa-section {
+          color: $brand-accent;
+        }
+        
+        .achievements {
+          h6 {
+            color: $brand-accent;
+          }
+          
+          ul li {
+            color: var(--text-secondary);
+          }
+        }
+      }
+    }
+
+    .education-item .timeline-dot {
+      background: $gradient-accent;
+      border-color: var(--card-color);
+    }
+  }
+}

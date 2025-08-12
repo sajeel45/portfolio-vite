@@ -1,0 +1,304 @@
+// ==========================================
+// Global Styles - Purple Theme
+// ==========================================
+
+@import 'variables';
+
+// Reset and base styles
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: $font-family-primary;
+  font-size: $font-size-base;
+  font-weight: $font-weight-normal;
+  line-height: 1.6;
+  color: $light-text;
+  background-color: $light-bg;
+  margin: 0;
+  padding: 0;
+  transition: $transition-base;
+}
+
+// Dark theme styles with high contrast
+.dark-theme {
+  background-color: $dark-bg !important;
+  color: $dark-text !important;
+
+  // Override Bootstrap variables for dark theme
+  --bs-body-bg: #{$dark-bg};
+  --bs-body-color: #{$dark-text};
+  --bs-light: #{$dark-surface};
+  --bs-dark: #{$dark-bg};
+  --bs-secondary: #{$dark-text-secondary};
+  
+  // Custom CSS variables for better control
+  --surface-color: #{$dark-surface};
+  --card-color: #{$dark-card};
+  --text-color: #{$dark-text};
+  --text-secondary: #{$dark-text-secondary};
+  --border-color: #{$dark-border};
+  --accent-color: #{$dark-accent};
+  
+  // Gray scale for dark theme
+  --bs-gray-100: #{lighten($dark-bg, 5%)};
+  --bs-gray-200: #{lighten($dark-bg, 10%)};
+  --bs-gray-300: #{lighten($dark-bg, 15%)};
+  --bs-gray-400: #{lighten($dark-bg, 20%)};
+  --bs-gray-500: #{lighten($dark-bg, 25%)};
+  --bs-gray-600: #{lighten($dark-bg, 35%)};
+  --bs-gray-700: #{$dark-surface};
+  --bs-gray-800: #{$dark-card};
+  --bs-gray-900: #{lighten($dark-bg, 60%)};
+}
+
+// Light theme CSS variables
+body:not(.dark-theme) {
+  --surface-color: #{$light-surface};
+  --card-color: #{$light-bg};
+  --text-color: #{$light-text};
+  --text-secondary: #{$light-text-secondary};
+  --border-color: #{$light-border};
+  --accent-color: #{$brand-primary};
+}
+
+// Typography
+h1, h2, h3, h4, h5, h6 {
+  font-family: $font-family-secondary;
+  font-weight: $font-weight-bold;
+  line-height: 1.2;
+  margin-bottom: $spacer-md;
+  color: var(--text-color);
+}
+
+p {
+  margin-bottom: $spacer-md;
+  color: var(--text-secondary);
+}
+
+a {
+  color: $brand-primary;
+  text-decoration: none;
+  transition: $transition-base;
+
+  &:hover {
+    color: $brand-secondary;
+    text-decoration: none;
+  }
+}
+
+// Dark theme link styles
+.dark-theme a {
+  color: $brand-secondary;
+
+  &:hover {
+    color: $brand-accent;
+  }
+}
+
+// Utility classes
+.text-center { text-align: center; }
+.text-left { text-align: left; }
+.text-right { text-align: right; }
+
+.mb-0 { margin-bottom: 0; }
+.mb-1 { margin-bottom: $spacer-xs; }
+.mb-2 { margin-bottom: $spacer-sm; }
+.mb-3 { margin-bottom: $spacer-md; }
+.mb-4 { margin-bottom: $spacer-lg; }
+.mb-5 { margin-bottom: $spacer-xl; }
+
+.mt-0 { margin-top: 0; }
+.mt-1 { margin-top: $spacer-xs; }
+.mt-2 { margin-top: $spacer-sm; }
+.mt-3 { margin-top: $spacer-md; }
+.mt-4 { margin-top: $spacer-lg; }
+.mt-5 { margin-top: $spacer-xl; }
+
+// Enhanced button styles with purple theme
+.btn {
+  display: inline-block;
+  padding: $spacer-sm $spacer-lg;
+  border: none;
+  border-radius: $border-radius;
+  font-weight: $font-weight-medium;
+  text-align: center;
+  cursor: pointer;
+  transition: $transition-base;
+  text-decoration: none;
+  font-size: $font-size-base;
+
+  &:hover {
+    transform: translateY(-2px);
+    box-shadow: $box-shadow-purple-lg;
+    text-decoration: none;
+  }
+
+  &:focus {
+    outline: none;
+    box-shadow: 0 0 0 3px rgba(139, 92, 246, 0.3);
+  }
+}
+
+.btn-primary {
+  background: $gradient-primary;
+  color: white;
+  border: 2px solid transparent;
+
+  &:hover {
+    background: $gradient-accent;
+    color: white;
+    text-decoration: none;
+  }
+
+  &:focus {
+    box-shadow: 0 0 0 3px rgba(139, 92, 246, 0.3);
+  }
+}
+
+.btn-secondary {
+  background: transparent;
+  color: $brand-primary;
+  border: 2px solid $brand-primary;
+
+  &:hover {
+    background: $brand-primary;
+    color: white;
+    text-decoration: none;
+  }
+
+  &:focus {
+    box-shadow: 0 0 0 3px rgba(139, 92, 246, 0.3);
+  }
+}
+
+.btn-outline-primary {
+  background: transparent;
+  color: white;
+  border: 2px solid white;
+
+  &:hover {
+    background: white;
+    color: $brand-primary;
+    border-color: white;
+  }
+}
+
+// Dark theme button adjustments
+.dark-theme {
+  .btn-secondary {
+    color: $brand-secondary;
+    border-color: $brand-secondary;
+
+    &:hover {
+      background: $brand-secondary;
+      color: $dark-bg;
+    }
+  }
+}
+
+// Container
+.container-custom {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 $spacer-md;
+}
+
+// Section spacing
+.section {
+  padding: $spacer-xl 0;
+}
+
+// Animation utilities
+.fade-in {
+  animation: fadeIn 0.8s ease-in-out;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+// Scroll padding for fixed header
+html {
+  scroll-padding-top: 80px;
+}
+
+// Enhanced custom scrollbar with purple theme
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: $light-surface;
+}
+
+::-webkit-scrollbar-thumb {
+  background: $gradient-primary;
+  border-radius: $border-radius;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: $gradient-accent;
+}
+
+// Dark theme scrollbar
+.dark-theme {
+  ::-webkit-scrollbar-track {
+    background: $dark-surface;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    background: $gradient-accent;
+  }
+
+  ::-webkit-scrollbar-thumb:hover {
+    background: $brand-accent;
+  }
+}
+
+// Enhanced focus styles for accessibility
+*:focus {
+  outline: 2px solid $brand-secondary;
+  outline-offset: 2px;
+}
+
+.dark-theme *:focus {
+  outline-color: $brand-accent;
+}
+
+// Loading animations
+@keyframes pulse {
+  0%, 100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.5;
+  }
+}
+
+.loading {
+  animation: pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
+
+// Text selection styles
+::selection {
+  background-color: rgba(139, 92, 246, 0.3);
+  color: $dark-text;
+}
+
+.dark-theme ::selection {
+  background-color: rgba(168, 85, 247, 0.4);
+  color: $dark-text;
+}

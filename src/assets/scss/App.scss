@@ -1,0 +1,41 @@
+// ==========================================
+// App.scss - Main application styles
+// ==========================================
+
+// Import Font Awesome
+@import '@fortawesome/fontawesome-free/scss/fontawesome';
+@import '@fortawesome/fontawesome-free/scss/solid';
+@import '@fortawesome/fontawesome-free/scss/brands';
+
+// Import Bootstrap
+@import 'bootstrap/scss/bootstrap';
+
+// Import our custom variables and global styles
+@import './variables';
+@import './global';
+
+// ==========================================
+// Page-specific styles
+// ==========================================
+
+// Note: Page-specific styles will be added as components are created
+// Examples:
+// .home-page { }
+// .about-page { }
+// .portfolio-page { }
+// .contact-page { }
+// .resume-page { }
+
+// ==========================================
+// Layout styles
+// ==========================================
+
+#app {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.main-content {
+  flex: 1;
+}

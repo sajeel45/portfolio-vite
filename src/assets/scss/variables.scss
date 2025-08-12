@@ -1,0 +1,115 @@
+// ==========================================
+// SCSS Variables - Purple Theme
+// ==========================================
+
+// Bootstrap Colors (keeping some defaults)
+$primary-color: #6f42c1;
+$secondary-color: #6c757d;
+$success-color: #20c997;
+$danger-color: #dc3545;
+$warning-color: #ffc107;
+$info-color: #0dcaf0;
+$light-color: #f8f9fa;
+$dark-color: #212529;
+
+// Purple Brand Colors - Main Theme
+$brand-primary: #6366f1;        // Modern indigo-purple
+$brand-secondary: #8b5cf6;      // Vibrant purple
+$brand-accent: #a855f7;         // Light purple accent
+$brand-dark: #4c1d95;           // Dark purple
+$brand-light: #e0e7ff;          // Very light purple
+
+// Additional Purple Shades
+$purple-50: #faf5ff;
+$purple-100: #f3e8ff;
+$purple-200: #e9d5ff;
+$purple-300: #d8b4fe;
+$purple-400: #c084fc;
+$purple-500: #a855f7;
+$purple-600: #9333ea;
+$purple-700: #7c3aed;
+$purple-800: #6b21a8;
+$purple-900: #581c87;
+
+// Additional Color Shades
+$green-400: #4ade80;
+$green-500: #22c55e;
+$green-600: #16a34a;
+$green-700: #15803d;
+
+$blue-400: #60a5fa;
+$blue-500: #3b82f6;
+$blue-600: #2563eb;
+
+// Light Theme Colors
+$light-bg: #ffffff;
+$light-surface: #f8fafc;
+$light-text: #1e293b;
+$light-text-secondary: #64748b;
+$light-border: #e2e8f0;
+
+// Dark Theme Colors - High Contrast for Better Readability
+$dark-bg: #0f172a;              // Very dark blue-gray
+$dark-surface: #1e293b;         // Dark surface
+$dark-card: #334155;            // Card background
+$dark-text: #f1f5f9;           // Light text - high contrast
+$dark-text-secondary: #cbd5e1;  // Secondary text - good contrast
+$dark-border: #475569;          // Border color
+$dark-accent: #3b82f6;          // Blue accent for dark mode
+
+// Typography
+$font-family-primary: 'Inter', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+$font-family-secondary: 'Poppins', 'Inter', sans-serif;
+$font-size-base: 1rem;
+$font-size-small: 0.875rem;
+$font-size-large: 1.25rem;
+$font-weight-light: 300;
+$font-weight-normal: 400;
+$font-weight-medium: 500;
+$font-weight-semibold: 600;
+$font-weight-bold: 700;
+
+// Spacing
+$spacer: 1rem;
+$spacer-xs: $spacer * 0.25;
+$spacer-sm: $spacer * 0.5;
+$spacer-md: $spacer * 1;
+$spacer-lg: $spacer * 1.5;
+$spacer-xl: $spacer * 3;
+
+// Breakpoints
+$breakpoint-xs: 576px;
+$breakpoint-sm: 768px;
+$breakpoint-md: 992px;
+$breakpoint-lg: 1200px;
+$breakpoint-xl: 1400px;
+
+// Border radius
+$border-radius-sm: 0.25rem;
+$border-radius: 0.5rem;
+$border-radius-lg: 0.75rem;
+$border-radius-xl: 1rem;
+
+// Shadows
+$box-shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+$box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+$box-shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+$box-shadow-xl: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+
+// Purple shadows for branded elements
+$box-shadow-purple: 0 4px 14px 0 rgba(139, 92, 246, 0.25);
+$box-shadow-purple-lg: 0 10px 28px 0 rgba(139, 92, 246, 0.35);
+
+// Dark theme shadows
+$box-shadow-dark: 0 4px 6px -1px rgba(0, 0, 0, 0.3), 0 2px 4px -1px rgba(0, 0, 0, 0.2);
+$box-shadow-dark-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.4), 0 4px 6px -2px rgba(0, 0, 0, 0.3);
+
+// Transitions
+$transition-base: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+$transition-fast: all 0.15s cubic-bezier(0.4, 0, 0.2, 1);
+$transition-slow: all 0.6s cubic-bezier(0.4, 0, 0.2, 1);
+
+// Gradients
+$gradient-primary: linear-gradient(135deg, $brand-primary 0%, $brand-secondary 100%);
+$gradient-accent: linear-gradient(135deg, $brand-secondary 0%, $brand-accent 100%);
+$gradient-dark: linear-gradient(135deg, $dark-bg 0%, $dark-surface 100%);

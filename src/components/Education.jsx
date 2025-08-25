@@ -3,45 +3,35 @@ import './Education.scss';
 
 const Education = () => {
   const educationData = [
-    {
-      id: 1,
-      degree: "Bachelor of Science in Computer Science",
-      institution: "University of Technology",
-      period: "2019 - 2023",
-      description: "Specialized in Software Engineering with focus on web development, data structures, and algorithms.",
-      gpa: "3.8/4.0",
-      achievements: [
-        "Dean's List for 6 semesters",
-        "Best Final Year Project Award",
-        "President of Computer Science Society"
-      ]
-    },
-    {
-      id: 2,
-      degree: "Full Stack Web Development Bootcamp",
-      institution: "Tech Academy",
-      period: "2023",
-      description: "Intensive 6-month program covering modern web technologies including React, Node.js, and MongoDB.",
-      achievements: [
-        "Top 5% of cohort",
-        "Led team project development",
-        "Completed 10+ real-world projects"
-      ]
-    },
-    {
-      id: 3,
-      degree: "High School Diploma",
-      institution: "Metropolitan High School",
-      period: "2015 - 2019",
-      description: "Graduated with honors, focused on Mathematics and Computer Science.",
-      gpa: "3.9/4.0",
-      achievements: [
-        "Valedictorian",
-        "Mathematics Olympiad Winner",
-        "Computer Club Founder"
-      ]
-    }
-  ];
+      {
+        id: 1,
+        degree: "Bachelors in Software Engineering",
+        institution: "National Textile University, Faisalabad",
+        period: "2020 - 2024",
+        description: "Completed a comprehensive 4-year program in Software Engineering, focusing on modern software development practices, web technologies, and project-based learning. Developed strong analytical, teamwork, and problem-solving skills.",
+        gpa: "3.59/4.0",
+        achievements: [
+          "Graduated with a strong academic record",
+          "Final Year Project: YarnWise – A modern inventory solution for the yarn market, developed in Next.js, helping local businesses efficiently manage stock and sales",
+          "Completed multiple software projects as part of coursework",
+          "Active participant in university tech events and seminars"
+        ]
+      },
+      {
+        id: 2,
+        degree: "Web Development Course (Opus Tech)",
+        institution: "Opus Tech Software House",
+        period: "Aug 2024 - Aug 2025",
+        description: "Joined Opus Tech for a professional web development course. From August to December, learned the fundamentals of HTML, CSS, and PHP. From December to August, focused on advanced JavaScript, React.js, and Next.js, building real-world projects and gaining hands-on experience in modern web development.",
+        achievements: [
+          "Mastered HTML, CSS, and PHP basics (Aug - Dec 2024)",
+          "Built several static and dynamic web pages",
+          "Advanced to React.js and Next.js (Dec 2024 - Aug 2025)",
+          "Developed modern web apps using React and Next.js",
+          "Collaborated with team on real-world projects"
+        ]
+      }
+    ];
 
   return (
     <section id="education" className="education-section section">

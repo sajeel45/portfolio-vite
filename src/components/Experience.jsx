@@ -14,67 +14,64 @@ const Experience = () => {
   const experiences = [
     {
       id: 1,
-      title: "Senior Full Stack Developer",
-      company: "TechCorp Solutions",
-      period: "2023 - Present",
-      location: "Remote",
+      title: "MERN Stack Developer",
+      company: "Genius Mind Zone",
+      period: "August 2024 - Present",
+      location: "On-site",
       type: "Full-time",
-      description: "Lead development of enterprise web applications using React, Node.js, and cloud technologies. Mentor junior developers and contribute to technical architecture decisions.",
+      description: "Currently working as a MERN stack developer, delivering scalable platforms and mobile applications.",
       responsibilities: [
-        "Developed and maintained 5+ large-scale web applications",
-        "Led a team of 4 developers in agile development process",
-        "Implemented CI/CD pipelines reducing deployment time by 60%",
-        "Optimized database queries improving performance by 40%"
+        "Developed and maintained brandsmeetcreators.com platform",
+        "Built and enhanced ilmiya educational platform",
+        "Created and deployed React Native mobile applications"
       ],
-      technologies: ["React", "Node.js", "MongoDB", "AWS", "Docker", "TypeScript"]
+      technologies: ["MongoDB", "Express.js", "React", "Node.js", "React Native"]
     },
     {
       id: 2,
-      title: "Full Stack Developer",
-      company: "Digital Innovations Inc.",
-      period: "2022 - 2023",
-      location: "New York, NY",
-      type: "Full-time",
-      description: "Developed responsive web applications and RESTful APIs. Collaborated with cross-functional teams to deliver high-quality software solutions.",
+      title: "Personal Projects",
+      company: "Freelance / Self-employed",
+      period: "August 2024 - Present",
+      location: "Remote",
+      type: "Freelance",
+      description: "Managed and delivered several personal projects, handling all aspects from design to deployment.",
       responsibilities: [
-        "Built responsive web applications using React and Redux",
-        "Developed RESTful APIs with Express.js and MongoDB",
-        "Implemented automated testing with Jest and Cypress",
-        "Collaborated with UX/UI designers to implement pixel-perfect designs"
+        "Developed and launched Musk Inventory System",
+        "Built Speedy Influencer platform",
+        "Created Iditech, Letscoinvest, and Allcarematch web applications",
+        "Handled project management, client communication, and deployment"
       ],
-      technologies: ["React", "Express.js", "MySQL", "Redux", "Jest", "CSS3"]
+      technologies: ["React", "Node.js", "MongoDB", "Express.js", "Next.js", "Tailwind CSS"]
     },
     {
       id: 3,
-      title: "Frontend Developer",
-      company: "StartupXYZ",
-      period: "2021 - 2022",
-      location: "San Francisco, CA",
-      type: "Contract",
-      description: "Focused on creating engaging user interfaces and improving user experience for B2B SaaS platform.",
+      title: "Next.js Developer",
+      company: "New Look Designs",
+      period: "January 2024 - July 2024",
+      location: "On-site",
+      type: "Full-time",
+      description: "Developed web applications using Next.js, focusing on performance and SEO optimization.",
       responsibilities: [
-        "Redesigned user interface increasing user engagement by 25%",
-        "Implemented responsive design for mobile and tablet devices",
-        "Optimized application performance reducing load time by 30%",
-        "Integrated third-party APIs and payment gateways"
+        "Built server-side rendered and static websites with Next.js",
+        "Integrated third-party services and APIs",
+        "Optimized applications for SEO and performance"
       ],
-      technologies: ["Vue.js", "JavaScript", "SCSS", "Bootstrap", "Figma"]
+      technologies: ["Next.js", "React", "JavaScript", "Tailwind CSS"]
     },
     {
       id: 4,
-      title: "Junior Web Developer",
-      company: "Web Solutions Agency",
-      period: "2020 - 2021",
-      location: "Los Angeles, CA",
-      type: "Full-time",
-      description: "Started my professional journey developing websites and learning modern web technologies under senior developer mentorship.",
+      title: "React Frontend Designer",
+      company: "Opus Tech",
+      period: "August 2023 - December 2023",
+      location: "On-site",
+      type: "Contract",
+      description: "Worked as a React frontend designer, creating modern and responsive UI components for client projects.",
       responsibilities: [
-        "Developed 10+ client websites using HTML, CSS, and JavaScript",
-        "Assisted in WordPress theme development and customization",
-        "Participated in code reviews and team meetings",
-        "Learned version control with Git and team collaboration"
+        "Designed and implemented reusable React components",
+        "Collaborated with backend developers for API integration",
+        "Ensured pixel-perfect and responsive layouts"
       ],
-      technologies: ["HTML5", "CSS3", "JavaScript", "WordPress", "PHP", "MySQL"]
+      technologies: ["React", "JavaScript", "CSS3", "SCSS"]
     }
   ];
 

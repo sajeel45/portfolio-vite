@@ -33,7 +33,8 @@ const Skills = () => {
         { name: "TypeScript", level: 80, icon: FaJsSquare },
         { name: "HTML5", level: 95, icon: FaHtml5 },
         { name: "CSS3/SCSS", level: 90, icon: FaCss3Alt },
-        { name: "Bootstrap", level: 85, icon: FaBootstrap }
+        { name: "Bootstrap", level: 85, icon: FaBootstrap },
+        { name: "Tailwind CSS", level: 85, icon: FaCss3Alt }
       ]
     },
     {
@@ -44,20 +45,21 @@ const Skills = () => {
         { name: "Express.js", level: 80, icon: FaCode },
         { name: "MongoDB", level: 75, icon: FaDatabase },
         { name: "MySQL", level: 70, icon: FaDatabase },
-        { name: "RESTful APIs", level: 85, icon: FaExchangeAlt },
-        { name: "GraphQL", level: 65, icon: FaProjectDiagram }
+        { name: "RESTful APIs", level: 85, icon: FaExchangeAlt }
       ]
     },
     {
-      title: "Tools & Technologies",
+      title: "Third Party Services",
       icon: FaTools,
       skills: [
-        { name: "Git", level: 90, icon: FaGitAlt },
-        { name: "Docker", level: 70, icon: FaDocker },
-        { name: "AWS", level: 65, icon: FaAws },
-        { name: "Webpack", level: 75, icon: FaCube },
-        { name: "Jest", level: 80, icon: FaVial },
-        { name: "Figma", level: 85, icon: FaFigma }
+        { name: "Clerk", level: 80, icon: FaGitAlt },
+        { name: "Redis", level: 75, icon: FaDatabase },
+        { name: "Twilio", level: 70, icon: FaExchangeAlt },
+        { name: "Beehiiv", level: 65, icon: FaCube },
+        { name: "TiktokScrapper", level: 60, icon: FaProjectDiagram },
+        { name: "Stripe", level: 80, icon: FaAws },
+        { name: "Authorize.Net", level: 70, icon: FaCode },
+        { name: "Ably", level: 65, icon: FaVial }
       ]
     }
   ];
@@ -126,8 +128,8 @@ const Skills = () => {
               <h4 className="mb-4">Other Technologies I've Worked With</h4>
               <div className="tech-badges">
                 {[
-                  'Vue.js', 'Angular', 'Python', 'Java', 'PHP', 'Laravel', 
-                  'WordPress', 'Firebase', 'Heroku', 'Netlify', 'Redux', 'Next.js'
+                  'Python', 'Vercel', 
+                  'Firebase', 'Netlify', 'Redux', 'Next.js'
                 ].map((tech, index) => (
                   <span key={index} className="tech-badge">
                     {tech}

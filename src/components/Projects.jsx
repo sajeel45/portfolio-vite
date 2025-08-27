@@ -17,133 +17,126 @@ const Projects = () => {
   const projects = [
     {
       id: 1,
-      title: "E-Commerce Platform",
+      title: "Musk Inventory System",
       category: "fullstack",
-      description: "A complete modern e-commerce solution with React frontend, Node.js backend, and advanced features like real-time inventory, AI-powered recommendations, and seamless payment integration.",
-      images: [
-        "/api/placeholder/800/500",
-        "/api/placeholder/800/500", 
-        "/api/placeholder/800/500",
-        "/api/placeholder/800/500"
-      ],
-      technologies: ["React", "Node.js", "MongoDB", "Stripe", "Redux", "Socket.io"],
+      description: "Inventory management system for a clothing designer company. Manages stock, orders, and reporting. I also maintain and manage their software ongoing.",
+      images: ["/api/placeholder/800/500"],
+      technologies: ["React", "Node.js", "MongoDB", "Express.js"],
       features: [
-        "🔐 Advanced user authentication & authorization",
-        "🛍️ AI-powered product recommendations",
-        "💳 Multi-payment gateway integration",
-        "📱 Progressive Web App (PWA)",
-        "📊 Real-time analytics dashboard",
-        "🚀 Microservices architecture"
+        "Inventory tracking and management",
+        "Order processing",
+        "Reporting and analytics",
+        "User management"
       ],
       highlights: {
-        performance: "99.9% uptime",
-        users: "10K+ active users",
-        revenue: "$500K+ processed"
+        client: "Clothing Designer Company",
+        status: "Ongoing maintenance"
       },
       status: "Production"
     },
     {
       id: 2,
-      title: "AI Task Management Suite",
-      category: "fullstack",
-      description: "Revolutionary task management platform with AI-powered insights, team collaboration, and smart automation features that boost productivity by 40%.",
-      images: [
-        "/api/placeholder/800/500",
-        "/api/placeholder/800/500",
-        "/api/placeholder/800/500"
-      ],
-      technologies: ["React", "TypeScript", "Python", "TensorFlow", "WebSocket", "PostgreSQL"],
+      title: "Appico App",
+      category: "frontend",
+      description: "Frontend-only information business web application to showcase work and portfolio. Developed for presentation and marketing purposes.",
+      images: ["/api/placeholder/800/500"],
+      technologies: ["React", "SCSS", "HTML5"],
       features: [
-        "🤖 AI-powered task prioritization",
-        "👥 Real-time team collaboration",
-        "📈 Advanced analytics & insights",
-        "🎯 Smart deadline predictions",
-        "📱 Cross-platform synchronization",
-        "🔔 Intelligent notifications"
+        "Modern responsive UI",
+        "Portfolio showcase",
+        "Business information display"
       ],
       highlights: {
-        efficiency: "40% productivity boost",
-        teams: "500+ teams",
-        tasks: "1M+ tasks managed"
+        type: "Frontend only"
       },
-      status: "Beta"
+      status: "Production"
     },
     {
       id: 3,
-      title: "FinTech Dashboard",
-      category: "frontend",
-      description: "Sophisticated financial dashboard with real-time market data, portfolio management, and advanced charting capabilities for institutional investors.",
-      images: [
-        "/api/placeholder/800/500",
-        "/api/placeholder/800/500",
-        "/api/placeholder/800/500",
-        "/api/placeholder/800/500",
-        "/api/placeholder/800/500"
-      ],
-      technologies: ["React", "D3.js", "WebSocket", "Chart.js", "Material-UI", "Redux"],
+      title: "Speedy Influencer",
+      category: "fullstack",
+      description: "Social tool for influencers. Users purchase subscriptions, access a dashboard, and generate GPT-powered content for social media and affiliate marketing by simply entering their product title.",
+      images: ["/api/placeholder/800/500"],
+      technologies: ["React", "Node.js", "MongoDB", "Express.js", "OpenAI API"],
       features: [
-        "📊 Real-time market data visualization",
-        "💰 Portfolio performance tracking",
-        "📈 Advanced technical analysis tools",
-        "🔔 Smart trading alerts",
-        "📱 Mobile-first responsive design",
-        "🔒 Bank-level security"
+        "Subscription management",
+        "Dashboard for users",
+        "GPT-generated content",
+        "Affiliate marketing tools"
       ],
       highlights: {
-        data: "Real-time processing",
-        assets: "$100M+ tracked",
-        latency: "<50ms response"
+        ai: "GPT-powered content"
       },
       status: "Production"
     },
     {
       id: 4,
-      title: "Healthcare Mobile App",
-      category: "mobile",
-      description: "Comprehensive healthcare mobile application with telemedicine features, appointment scheduling, and health monitoring capabilities.",
-      images: [
-        "/api/placeholder/800/500",
-        "/api/placeholder/800/500",
-        "/api/placeholder/800/500"
-      ],
-      technologies: ["React Native", "Node.js", "MongoDB", "WebRTC", "Firebase"],
+      title: "Iditech",
+      category: "fullstack",
+      description: "Platform for managing inventory of automotive parts. Clients can onboard, export data in various formats, and view graphical visualizations.",
+      images: ["/api/placeholder/800/500"],
+      technologies: ["React", "Node.js", "MongoDB", "Express.js", "Chart.js"],
       features: [
-        "🏥 Telemedicine video consultations",
-        "📅 Smart appointment scheduling",
-        "💊 Medication reminders",
-        "📊 Health metrics tracking",
-        "🔔 Emergency contact system",
-        "📱 Offline mode support"
+        "Client onboarding",
+        "Inventory management",
+        "Data export (CSV, Excel, etc.)",
+        "Graphical data visualization"
       ],
       highlights: {
-        patients: "50K+ patients",
-        consultations: "100K+ consultations",
-        rating: "4.8/5 rating"
+        export: "Multi-format export",
+        visualization: "Graphical analytics"
       },
       status: "Production"
     },
     {
       id: 5,
-      title: "Blockchain Analytics Platform",
-      category: "backend",
-      description: "Advanced blockchain analytics platform for cryptocurrency tracking, transaction analysis, and compliance monitoring with real-time insights.",
-      images: [
-        "/api/placeholder/800/500",
-        "/api/placeholder/800/500"
-      ],
-      technologies: ["Python", "FastAPI", "Ethereum", "Web3.py", "Redis", "Kafka"],
+      title: "Lets Co Invest",
+      category: "fullstack",
+      description: "Real estate investing platform where users can purchase shares of properties. Includes custom wallet functionality, deposit/withdrawal, and admin portal for management.",
+      images: ["/api/placeholder/800/500"],
+      technologies: ["React", "Node.js", "MongoDB", "Express.js", "Stripe"],
       features: [
-        "⛓️ Multi-blockchain support",
-        "📊 Transaction flow analysis",
-        "🔍 Compliance monitoring",
-        "📈 Market sentiment analysis",
-        "🔔 Real-time alerts",
-        "🔒 Enterprise security"
+        "Property share purchasing",
+        "Custom wallet (deposit/withdraw)",
+        "Admin portal"
       ],
       highlights: {
-        transactions: "1B+ transactions",
-        chains: "10+ blockchains",
-        accuracy: "99.9% accuracy"
+        wallet: "Custom wallet integration"
+      },
+      status: "Production"
+    },
+    {
+      id: 6,
+      title: "Lets Co Invest Mobile App",
+      category: "mobile",
+      description: "Mobile application for Lets Co Invest, developed in React Native. Allows users to invest in properties, manage their wallet, and access platform features on mobile.",
+      images: ["/api/placeholder/800/500"],
+      technologies: ["React Native", "Node.js", "MongoDB", "Express.js", "Stripe"],
+      features: [
+        "Mobile property investment",
+        "Wallet management",
+        "Push notifications"
+      ],
+      highlights: {
+        mobile: "React Native app"
+      },
+      status: "Production"
+    },
+    {
+      id: 7,
+      title: "AllCareMatch",
+      category: "fullstack",
+      description: "Healthcare platform for doctors and patients. Doctors can apply for jobs posted by patients, and patients can invite doctors directly. Designed to make finding care easier and enable direct communication for in-person meetings.",
+      images: ["/api/placeholder/800/500"],
+      technologies: ["React", "Node.js", "MongoDB", "Express.js"],
+      features: [
+        "Doctor and patient onboarding",
+        "Job posting and application",
+        "Direct invitations",
+        "In-person meeting facilitation"
+      ],
+      highlights: {
+        communication: "Direct doctor-patient contact"
       },
       status: "Production"
     }
@@ -198,15 +191,27 @@ const Projects = () => {
 
         {/* Projects Grid */}
         <div className="row g-4">
-          {filteredProjects.map((project, index) => (
-            <div key={project.id} className="col-lg-6 col-xl-4">
-              <ProjectCard 
-                project={project} 
-                index={index}
-                onSelect={() => setActiveProject(project)}
-              />
+          {filteredProjects.length === 0 ? (
+            <div className="col-12">
+              <div className="coming-soon-card text-center p-5 my-4">
+                <div className="coming-soon-icon mb-3" style={{fontSize: '3rem', color: '#8b5cf6'}}>
+                  <span role="img" aria-label="sparkles">✨</span>
+                </div>
+                <h3 className="mb-2" style={{color: '#6366f1', fontWeight: 'bold'}}>Projects Coming Soon</h3>
+                <p style={{color: '#6b7280', fontSize: '1.1rem'}}>Stay tuned! Exciting new projects for this category will be added soon.</p>
+              </div>
             </div>
-          ))}
+          ) : (
+            filteredProjects.map((project, index) => (
+              <div key={project.id} className="col-lg-6 col-xl-4">
+                <ProjectCard 
+                  project={project} 
+                  index={index}
+                  onSelect={() => setActiveProject(project)}
+                />
+              </div>
+            ))
+          )}
         </div>
 
         {/* Project Modal */}
@@ -282,37 +287,32 @@ const ProjectCard = ({ project, index, onSelect }) => {
         </div>
       </div>
 
-      <div className="project-content">
-        <div className="project-header">
-          <h3 className="project-title">
-            {getCategoryIcon(project.category)}
-            {project.title}
-          </h3>
-          <span className={`category-badge ${project.category}`}>
-            {project.category}
-          </span>
+      <div className="project-content improved-project-content">
+        <div className="project-header d-flex align-items-center justify-content-between mb-2">
+          <div className="d-flex align-items-center">
+            <span className="category-icon me-2">{getCategoryIcon(project.category)}</span>
+            <h3 className="project-title mb-0">{project.title}</h3>
+          </div>
+          <span className={`category-badge ${project.category}`}>{project.category.toUpperCase()}</span>
         </div>
 
-        <p className="project-description">
-          {project.description.substring(0, 120)}...
+        <p className="project-description mb-2" title={project.description}>
+          {project.description.length > 120 ? project.description.substring(0, 120) + "..." : project.description}
         </p>
 
-        <div className="project-highlights">
+        <div className="project-highlights d-flex flex-wrap gap-2 mb-2">
           {Object.entries(project.highlights).map(([key, value]) => (
-            <div key={key} className="highlight-item">
+            <div key={key} className="highlight-item px-2 py-1 rounded bg-dark text-light">
+              <span className="highlight-label fw-bold text-capitalize me-1">{key}:</span>
               <span className="highlight-value">{value}</span>
-              <span className="highlight-label">{key}</span>
             </div>
           ))}
         </div>
 
-        <div className="project-tech">
-          {project.technologies.slice(0, 3).map((tech, idx) => (
-            <span key={idx} className="tech-tag">{tech}</span>
+        <div className="project-tech d-flex flex-wrap gap-2">
+          {project.technologies.map((tech, idx) => (
+            <span key={idx} className="tech-tag px-2 py-1 rounded bg-secondary text-light">{tech}</span>
           ))}
-          {project.technologies.length > 3 && (
-            <span className="tech-more">+{project.technologies.length - 3}</span>
-          )}
         </div>
       </div>
     </div>

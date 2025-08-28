@@ -9,6 +9,28 @@ import {
   FaMobile
 } from 'react-icons/fa';
 import './Projects.scss';
+import stake1 from "../assets/images/stake-1.png"
+import stake2 from "../assets/images/stake-2.png"
+import stake3 from "../assets/images/stake-3.png"
+import speedy1 from "../assets/images/speedy-1.png"
+import speedy2 from "../assets/images/speedy-2.png"
+import iditech1 from "../assets/images/iditech-1.png"
+import iditech2 from "../assets/images/iditech-2.png"
+import iditech3 from "../assets/images/iditech-3.png"
+import allcare1 from "../assets/images/allcare-1.png"
+import allcare2 from "../assets/images/allcare-2.png"
+import allcare3 from "../assets/images/allcare-3.png"
+import musk1 from "../assets/images/musk-1.png"
+import musk2 from "../assets/images/musk-2.png"
+import musk3 from "../assets/images/musk-3.png"
+import appico1 from "../assets/images/appico-1.png"
+import appico2 from "../assets/images/appico-2.png"
+import appico3 from "../assets/images/appico-3.png"
+import appico4 from "../assets/images/appico-4.png"
+import stakeApp1 from "../assets/images/stake-app-1.jpeg"
+import stakeApp2 from "../assets/images/stake-app-2.jpeg"
+import stakeApp3 from "../assets/images/stake-app-3.jpeg"
+import stakeApp4 from "../assets/images/stake-app-4.jpeg"
 
 const Projects = () => {
   const [activeFilter, setActiveFilter] = useState('all');
@@ -16,11 +38,100 @@ const Projects = () => {
 
   const projects = [
     {
+      id: 7,
+      title: "AllCareMatch",
+      category: "fullstack",
+      description: "Healthcare platform for doctors and patients. Doctors can apply for jobs posted by patients, and patients can invite doctors directly. Designed to make finding care easier and enable direct communication for in-person meetings.",
+      images: [allcare1, allcare2, allcare3],
+      technologies: ["React", "Node.js", "MongoDB", "Express.js"],
+      features: [
+        "Doctor and patient onboarding",
+        "Job posting and application",
+        "Direct invitations",
+        "In-person meeting facilitation"
+      ],
+      highlights: {
+        communication: "Direct doctor-patient contact"
+      },
+      status: "Production"
+    },
+    {
+      id: 5,
+      title: "Lets Co Invest",
+      category: "fullstack",
+      description: "Real estate investing platform where users can purchase shares of properties. Includes custom wallet functionality, deposit/withdrawal, and admin portal for management.",
+      images: [stake1, stake2, stake3],
+      technologies: ["React", "Node.js", "MongoDB", "Express.js", "Stripe"],
+      features: [
+        "Property share purchasing",
+        "Custom wallet (deposit/withdraw)",
+        "Admin portal"
+      ],
+      highlights: {
+        wallet: "Custom wallet integration"
+      },
+      status: "Production"
+    },
+    {
+      id: 6,
+      title: "Lets Co Invest Mobile App",
+      category: "mobile",
+      description: "Mobile application for Lets Co Invest, developed in React Native. Allows users to invest in properties, manage their wallet, and access platform features on mobile.",
+      images: [stakeApp1, stakeApp2, stakeApp3, stakeApp4],
+      technologies: ["React Native", "Node.js", "MongoDB", "Express.js", "Stripe"],
+      features: [
+        "Mobile property investment",
+        "Wallet management",
+        "Push notifications"
+      ],
+      highlights: {
+        mobile: "React Native app"
+      },
+      status: "Production"
+    },
+    {
+      id: 4,
+      title: "Iditech",
+      category: "fullstack",
+      description: "Platform for managing inventory of automotive parts. Clients can onboard, export data in various formats, and view graphical visualizations.",
+      images: [iditech1, iditech2, iditech3],
+      technologies: ["React", "Node.js", "MongoDB", "Express.js", "Chart.js"],
+      features: [
+        "Client onboarding",
+        "Inventory management",
+        "Data export (CSV, Excel, etc.)",
+        "Graphical data visualization"
+      ],
+      highlights: {
+        export: "Multi-format export",
+        visualization: "Graphical analytics"
+      },
+      status: "Production"
+    },
+    {
+      id: 3,
+      title: "Speedy Influencer",
+      category: "fullstack",
+      description: "Social tool for influencers. Users purchase subscriptions, access a dashboard, and generate GPT-powered content for social media and affiliate marketing by simply entering their product title.",
+      images: [speedy1, speedy2],
+      technologies: ["React", "Node.js", "MongoDB", "Express.js", "OpenAI API"],
+      features: [
+        "Subscription management",
+        "Dashboard for users",
+        "GPT-generated content",
+        "Affiliate marketing tools"
+      ],
+      highlights: {
+        ai: "GPT-powered content"
+      },
+      status: "Production"
+    },
+    {
       id: 1,
       title: "Musk Inventory System",
       category: "fullstack",
       description: "Inventory management system for a clothing designer company. Manages stock, orders, and reporting. I also maintain and manage their software ongoing.",
-      images: ["/api/placeholder/800/500"],
+      images: [musk1, musk2, musk3],
       technologies: ["React", "Node.js", "MongoDB", "Express.js"],
       features: [
         "Inventory tracking and management",
@@ -39,7 +150,7 @@ const Projects = () => {
       title: "Appico App",
       category: "frontend",
       description: "Frontend-only information business web application to showcase work and portfolio. Developed for presentation and marketing purposes.",
-      images: ["/api/placeholder/800/500"],
+      images: [appico1, appico2, appico3, appico4],
       technologies: ["React", "SCSS", "HTML5"],
       features: [
         "Modern responsive UI",
@@ -48,95 +159,6 @@ const Projects = () => {
       ],
       highlights: {
         type: "Frontend only"
-      },
-      status: "Production"
-    },
-    {
-      id: 3,
-      title: "Speedy Influencer",
-      category: "fullstack",
-      description: "Social tool for influencers. Users purchase subscriptions, access a dashboard, and generate GPT-powered content for social media and affiliate marketing by simply entering their product title.",
-      images: ["/api/placeholder/800/500"],
-      technologies: ["React", "Node.js", "MongoDB", "Express.js", "OpenAI API"],
-      features: [
-        "Subscription management",
-        "Dashboard for users",
-        "GPT-generated content",
-        "Affiliate marketing tools"
-      ],
-      highlights: {
-        ai: "GPT-powered content"
-      },
-      status: "Production"
-    },
-    {
-      id: 4,
-      title: "Iditech",
-      category: "fullstack",
-      description: "Platform for managing inventory of automotive parts. Clients can onboard, export data in various formats, and view graphical visualizations.",
-      images: ["/api/placeholder/800/500"],
-      technologies: ["React", "Node.js", "MongoDB", "Express.js", "Chart.js"],
-      features: [
-        "Client onboarding",
-        "Inventory management",
-        "Data export (CSV, Excel, etc.)",
-        "Graphical data visualization"
-      ],
-      highlights: {
-        export: "Multi-format export",
-        visualization: "Graphical analytics"
-      },
-      status: "Production"
-    },
-    {
-      id: 5,
-      title: "Lets Co Invest",
-      category: "fullstack",
-      description: "Real estate investing platform where users can purchase shares of properties. Includes custom wallet functionality, deposit/withdrawal, and admin portal for management.",
-      images: ["/api/placeholder/800/500"],
-      technologies: ["React", "Node.js", "MongoDB", "Express.js", "Stripe"],
-      features: [
-        "Property share purchasing",
-        "Custom wallet (deposit/withdraw)",
-        "Admin portal"
-      ],
-      highlights: {
-        wallet: "Custom wallet integration"
-      },
-      status: "Production"
-    },
-    {
-      id: 6,
-      title: "Lets Co Invest Mobile App",
-      category: "mobile",
-      description: "Mobile application for Lets Co Invest, developed in React Native. Allows users to invest in properties, manage their wallet, and access platform features on mobile.",
-      images: ["/api/placeholder/800/500"],
-      technologies: ["React Native", "Node.js", "MongoDB", "Express.js", "Stripe"],
-      features: [
-        "Mobile property investment",
-        "Wallet management",
-        "Push notifications"
-      ],
-      highlights: {
-        mobile: "React Native app"
-      },
-      status: "Production"
-    },
-    {
-      id: 7,
-      title: "AllCareMatch",
-      category: "fullstack",
-      description: "Healthcare platform for doctors and patients. Doctors can apply for jobs posted by patients, and patients can invite doctors directly. Designed to make finding care easier and enable direct communication for in-person meetings.",
-      images: ["/api/placeholder/800/500"],
-      technologies: ["React", "Node.js", "MongoDB", "Express.js"],
-      features: [
-        "Doctor and patient onboarding",
-        "Job posting and application",
-        "Direct invitations",
-        "In-person meeting facilitation"
-      ],
-      highlights: {
-        communication: "Direct doctor-patient contact"
       },
       status: "Production"
     }
@@ -229,16 +251,16 @@ const Projects = () => {
 // Project Card Component
 const ProjectCard = ({ project, index, onSelect }) => {
   const [currentImage, setCurrentImage] = useState(0);
-  const [isHovered, setIsHovered] = useState(false);
 
-  useEffect(() => {
-    if (isHovered && project.images.length > 1) {
-      const interval = setInterval(() => {
-        setCurrentImage((prev) => (prev + 1) % project.images.length);
-      }, 1500);
-      return () => clearInterval(interval);
-    }
-  }, [isHovered, project.images.length]);
+  const nextImage = (e) => {
+    e.stopPropagation();
+    setCurrentImage((prev) => (prev + 1) % project.images.length);
+  };
+
+  const prevImage = (e) => {
+    e.stopPropagation();
+    setCurrentImage((prev) => (prev - 1 + project.images.length) % project.images.length);
+  };
 
   const getCategoryIcon = (category) => {
     switch (category) {
@@ -254,37 +276,34 @@ const ProjectCard = ({ project, index, onSelect }) => {
     <div 
       className={`project-card animate-card`}
       style={{ animationDelay: `${index * 0.1}s` }}
-      onMouseEnter={() => setIsHovered(true)}
-      onMouseLeave={() => setIsHovered(false)}
+      onClick={onSelect}
     >
       <div className="project-image">
-        {project.images.map((image, idx) => (
-          <img
-            key={idx}
-            src={image}
-            alt={`${project.title} - View ${idx + 1}`}
-            className={`project-img ${idx === currentImage ? 'active' : ''}`}
-          />
-        ))}
-        
-        <div className="project-overlay">
-          <div className="overlay-content">
-            <div className="project-status">{project.status}</div>
-            <button className="view-btn" onClick={onSelect}>
-              <FaPlay className="me-2" />
-              View Details
+        <img
+          src={project.images[currentImage]}
+          alt={`${project.title} - View ${currentImage + 1}`}
+          className="project-img active"
+        />
+        {project.images.length > 1 && (
+          <>
+            <button className="carousel-btn prev" onClick={prevImage}>
+              <FaArrowLeft />
             </button>
-          </div>
-        </div>
-
+            <button className="carousel-btn next" onClick={nextImage}>
+              <FaArrowRight />
+            </button>
+          </>
+        )}
         <div className="image-indicators">
           {project.images.map((_, idx) => (
             <span
               key={idx}
               className={`indicator ${idx === currentImage ? 'active' : ''}`}
+              onClick={(e) => { e.stopPropagation(); setCurrentImage(idx); }}
             />
           ))}
         </div>
+  {/* Removed project-overlay and overlay-content for clean carousel */}
       </div>
 
       <div className="project-content improved-project-content">

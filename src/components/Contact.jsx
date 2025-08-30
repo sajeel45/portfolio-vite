@@ -13,6 +13,7 @@ import {
   FaExclamationTriangle
 } from 'react-icons/fa';
 import './Contact.scss';
+import emailjs from 'emailjs-com';
 
 const Contact = () => {
   const [formData, setFormData] = useState({
@@ -76,6 +77,24 @@ const Contact = () => {
     }
   ];
 
+  const sendEmail = (e) => {
+    e.preventDefault();
+    setIsSubmitting(true);
+    setSubmitStatus(null);
+    emailjs.sendForm('service_6i82uqs', 'template_qzj4n45', e.target, 'B5AkgkirhyWeiDjaa')
+      .then((result) => {
+        setSubmitStatus('success');
+        setFormData({ name: '', email: '', subject: '', message: '' });
+        e.target.reset();
+      }, (error) => {
+        setSubmitStatus('error');
+      })
+      .finally(() => {
+        setIsSubmitting(false);
+        setTimeout(() => setSubmitStatus(null), 5000);
+      });
+  };
+
   return (
     <section id="contact" className="contact-section section">
       <div className="container">
@@ -138,7 +157,7 @@ const Contact = () => {
           {/* Contact Form */}
           <div className="col-lg-7">
             <div className="contact-form-wrapper">
-              <form className="contact-form" onSubmit={handleSubmit}>
+              <form className="contact-form" onSubmit={sendEmail}>
                 <div className="row g-3">
                   <div className="col-md-6">
                     <div className="form-group">

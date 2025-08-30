@@ -241,6 +241,28 @@
       }
     }
   }
+
+  // Contact form dark mode styles
+  .contact-section {
+    .contact-form-wrapper {
+      .contact-form {
+        .form-control,
+        textarea {
+          background: #23272f;
+          color: #fff;
+          border: 1px solid var(--border-color);
+        }
+        .form-control::placeholder,
+        textarea::placeholder {
+          color: #bbb;
+        }
+        label,
+        .form-label {
+          color: #fff;
+        }
+      }
+    }
+  }
 }
 
 // Responsive adjustments

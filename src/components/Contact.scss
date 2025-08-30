@@ -334,25 +334,40 @@
     }
 
     .contact-form-wrapper .contact-form {
-      background: rgba(255, 255, 255, 0.05);
+      background: rgba(30, 32, 38, 0.95);
       border-color: rgba(255, 255, 255, 0.1);
 
-      .form-group .form-control {
-        background: rgba(255, 255, 255, 0.85);
-
-        &:focus {
-          background: rgba(255, 255, 255, 0.95);
-        }
+      .form-group .form-control,
+      .form-group textarea.form-control {
+        background: #23272f;
+        color: #fff;
+        border: 1.5px solid rgba(255,255,255,0.15);
       }
-
+      .form-group .form-control:focus,
+      .form-group textarea.form-control:focus {
+        background: #23272f;
+        color: #fff;
+        border-color: #7a7cff;
+        box-shadow: 0 0 0 2px #7a7cff33;
+      }
+      .form-group .form-control::placeholder,
+      .form-group textarea.form-control::placeholder {
+        color: #bbb;
+        opacity: 1;
+      }
+      .form-label,
+      label {
+        color: #fff;
+      }
       .btn-primary {
-        background: rgba(255, 255, 255, 0.1);
-        border-color: rgba(255, 255, 255, 0.2);
-
-        &:hover:not(:disabled) {
-          background: rgba(255, 255, 255, 0.2);
-          border-color: rgba(255, 255, 255, 0.4);
-        }
+        background: #23272f;
+        color: #fff;
+        border-color: #7a7cff;
+      }
+      .btn-primary:hover:not(:disabled) {
+        background: #353a45;
+        color: #fff;
+        border-color: #a3a6ff;
       }
     }
   }

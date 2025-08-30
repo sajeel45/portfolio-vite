@@ -53,8 +53,8 @@ const Contact = () => {
     {
       icon: FaEnvelope,
       title: "Email",
-      content: "muhammad.sajeel@example.com",
-      link: "mailto:muhammad.sajeel@example.com"
+      content: "msajeel065@gmail.com",
+      link: "mailto:msajeel065@gmail.com"
     },
     {
       icon: FaPhone,

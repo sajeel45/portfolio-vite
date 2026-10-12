@@ -51,6 +51,7 @@ const Hero = () => {
         <div className="row align-items-center min-vh-100">
           <div className="col-lg-8 mx-auto text-center">
             <div className="hero-content fade-in">
+              <p className="hero-greeting mono-tag mb-3">$ whoami</p>
               <h1 className="hero-title mb-4">
                 Hi, I'm <span className="text-primary">Muhammad Sajeel</span>
               </h1>
@@ -60,12 +61,13 @@ const Hero = () => {
                 </span>
               </h2>
               <p className="hero-description lead mb-5">
-                Passionate about creating beautiful, functional, and user-centered digital experiences. 
-                I specialize in modern web technologies and love bringing ideas to life through code.
+                MERN stack developer building React/Next.js frontends and Node.js/Express/MongoDB
+                backends for SaaS, e-commerce, and real-time messaging products. Experienced
+                integrating Stripe, Twilio, OpenAI, and Clerk into production systems.
               </p>
               <div className="hero-buttons">
-                <a 
-                  href="#projects" 
+                <a
+                  href="#projects"
                   className="btn btn-primary btn-lg me-3 mb-3"
                   onClick={(e) => {
                     e.preventDefault();
@@ -74,15 +76,22 @@ const Hero = () => {
                 >
                   View My Work
                 </a>
-                <a 
-                  href="#contact" 
-                  className="btn btn-outline-primary btn-lg mb-3"
+                <a
+                  href="#contact"
+                  className="btn btn-outline-primary btn-lg me-3 mb-3"
                   onClick={(e) => {
                     e.preventDefault();
                     document.querySelector('#contact')?.scrollIntoView({ behavior: 'smooth' });
                   }}
                 >
                   Get In Touch
+                </a>
+                <a
+                  href="/Muhammad-Sajeel-Resume.pdf"
+                  className="btn btn-ghost btn-lg mb-3"
+                  download
+                >
+                  Download CV
                 </a>
               </div>
               <div className="hero-social mt-5">

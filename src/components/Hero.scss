@@ -1,11 +1,11 @@
 // ==========================================
-// Hero Section Styles - Purple Theme
+// Hero Section Styles - Dark/Techy Theme
 // ==========================================
 
 .hero-section {
   position: relative;
-  background: $gradient-primary;
-  color: white;
+  background: linear-gradient(160deg, $dark-bg 0%, $dark-surface 100%);
+  color: $dark-text;
   overflow: hidden;
   min-height: 100vh;
   display: flex;
@@ -18,10 +18,10 @@
     left: 0;
     right: 0;
     bottom: 0;
-    background: 
-      radial-gradient(circle at 25% 25%, rgba(168, 85, 247, 0.1) 0%, transparent 50%),
-      radial-gradient(circle at 75% 75%, rgba(99, 102, 241, 0.1) 0%, transparent 50%);
-    opacity: 0.8;
+    background:
+      radial-gradient(circle at 20% 20%, rgba(34, 211, 238, 0.14) 0%, transparent 50%),
+      radial-gradient(circle at 80% 75%, rgba(0, 229, 160, 0.1) 0%, transparent 50%);
+    opacity: 1;
   }
 
   .hero-content {
@@ -29,15 +29,17 @@
     z-index: 2;
   }
 
+  .hero-greeting {
+    color: $brand-secondary;
+    font-weight: $font-weight-medium;
+  }
+
   .hero-title {
     font-size: 3.5rem;
     font-weight: $font-weight-bold;
     line-height: 1.1;
     margin-bottom: $spacer-lg;
-    background: linear-gradient(135deg, white 0%, $purple-200 100%);
-    -webkit-background-clip: text;
-    -webkit-text-fill-color: transparent;
-    background-clip: text;
+    color: $dark-text;
 
     @media (max-width: $breakpoint-md) {
       font-size: 2.5rem;
@@ -48,7 +50,7 @@
     }
 
     .text-primary {
-      background: linear-gradient(135deg, $purple-300 0%, white 100%);
+      background: $gradient-text;
       -webkit-background-clip: text;
       -webkit-text-fill-color: transparent;
       background-clip: text;
@@ -58,7 +60,8 @@
   .hero-subtitle {
     font-size: 2rem;
     font-weight: $font-weight-light;
-    color: rgba(255, 255, 255, 0.9);
+    font-family: $font-family-mono;
+    color: rgba(230, 237, 243, 0.85);
     margin-bottom: $spacer-lg;
     min-height: 2.5rem; // Prevent layout shift during typing
     display: flex;
@@ -68,34 +71,34 @@
     user-select: none; // Prevent text selection
 
     @media (max-width: $breakpoint-md) {
-      font-size: 1.5rem;
+      font-size: 1.4rem;
       min-height: 2rem;
     }
 
     .typing-text {
       display: inline-block;
-      min-width: 300px; // Prevent layout shift
+      min-width: 320px; // Prevent layout shift
       text-align: left;
       position: relative;
-      
+
       @media (max-width: $breakpoint-md) {
-        min-width: 250px;
+        min-width: 260px;
       }
-      
+
       @media (max-width: $breakpoint-sm) {
-        min-width: 200px;
+        min-width: 210px;
       }
 
       &::after {
         content: '';
         display: inline-block;
-        background-color: rgba(255, 255, 255, 0.9);
+        background-color: $brand-primary;
         width: 3px;
         height: 1.2em;
         margin-left: 2px;
         animation: blink 1s infinite;
         vertical-align: text-top;
-        
+
         @media (max-width: $breakpoint-md) {
           width: 2px;
         }
@@ -104,14 +107,14 @@
   }
 
   .hero-description {
-    font-size: 1.25rem;
-    color: rgba(255, 255, 255, 0.8);
-    max-width: 600px;
+    font-size: 1.2rem;
+    color: $dark-text-secondary;
+    max-width: 640px;
     margin: 0 auto $spacer-xl;
-    line-height: 1.6;
+    line-height: 1.7;
 
     @media (max-width: $breakpoint-md) {
-      font-size: 1.1rem;
+      font-size: 1.05rem;
     }
   }
 
@@ -119,36 +122,49 @@
     .btn {
       padding: $spacer-md $spacer-xl;
       font-weight: $font-weight-semibold;
-      border-radius: $border-radius-lg;
+      border-radius: $border-radius-sm;
       transition: $transition-base;
-      font-size: 1.1rem;
+      font-size: 1.05rem;
 
       &:hover {
         transform: translateY(-3px);
-        box-shadow: $box-shadow-purple-lg;
       }
     }
 
     .btn-primary {
-      background: linear-gradient(135deg, white 0%, $purple-100 100%);
-      color: $brand-primary;
-      border: none;
+      background: $gradient-primary;
+      color: #04131a;
+      border: 2px solid transparent;
+      box-shadow: $box-shadow-purple;
 
       &:hover {
-        background: linear-gradient(135deg, $purple-50 0%, white 100%);
-        color: $brand-dark;
+        box-shadow: $box-shadow-purple-lg;
       }
     }
 
     .btn-outline-primary {
-      border-color: white;
-      color: white;
+      border: 2px solid rgba(230, 237, 243, 0.25);
+      color: $dark-text;
       background: transparent;
 
       &:hover {
-        background-color: white;
+        background-color: rgba(34, 211, 238, 0.08);
         color: $brand-primary;
-        border-color: white;
+        border-color: $brand-primary;
+      }
+    }
+
+    .btn-ghost {
+      border: 2px solid rgba(34, 211, 238, 0.35);
+      color: $brand-primary;
+      background: transparent;
+      font-family: $font-family-mono;
+      font-size: 0.95rem;
+
+      &:hover {
+        background-color: rgba(34, 211, 238, 0.1);
+        border-color: $brand-primary;
+        box-shadow: $box-shadow-purple;
       }
     }
   }
@@ -158,22 +174,22 @@
       display: inline-flex;
       align-items: center;
       justify-content: center;
-      width: 50px;
-      height: 50px;
-      background-color: rgba(255, 255, 255, 0.15);
-      color: white;
+      width: 48px;
+      height: 48px;
+      background-color: rgba(34, 211, 238, 0.08);
+      color: $dark-text;
       border-radius: 50%;
-      font-size: 1.25rem;
+      font-size: 1.2rem;
       transition: $transition-base;
       text-decoration: none;
-      border: 2px solid rgba(255, 255, 255, 0.2);
+      border: 1px solid rgba(34, 211, 238, 0.2);
 
       &:hover {
-        background: linear-gradient(135deg, white 0%, $purple-100 100%);
-        color: $brand-primary;
+        background: $gradient-primary;
+        color: #04131a;
         transform: translateY(-3px);
         box-shadow: $box-shadow-purple-lg;
-        border-color: white;
+        border-color: transparent;
       }
     }
   }
@@ -188,7 +204,7 @@
     .scroll-arrow {
       width: 2px;
       height: 30px;
-      background-color: white;
+      background-color: rgba(230, 237, 243, 0.4);
       margin: 0 auto;
       position: relative;
       animation: scrollBounce 2s infinite;
@@ -200,8 +216,8 @@
         left: -3px;
         width: 8px;
         height: 8px;
-        border-right: 2px solid white;
-        border-bottom: 2px solid white;
+        border-right: 2px solid $brand-primary;
+        border-bottom: 2px solid $brand-primary;
         transform: rotate(45deg);
       }
     }
@@ -223,61 +239,70 @@
   }
 }
 
-// Dark theme adjustments
-.dark-theme {
+// Light theme adjustments
+body:not(.dark-theme) {
   .hero-section {
-    background: linear-gradient(135deg, $dark-bg 0%, $dark-surface 100%);
-    
+    background: linear-gradient(160deg, #f0f9ff 0%, $light-bg 100%);
+    color: $light-text;
+
     &::before {
-      background: 
-        radial-gradient(circle at 25% 25%, rgba(139, 92, 246, 0.15) 0%, transparent 50%),
-        radial-gradient(circle at 75% 75%, rgba(168, 85, 247, 0.15) 0%, transparent 50%);
+      background:
+        radial-gradient(circle at 20% 20%, rgba(6, 182, 212, 0.1) 0%, transparent 50%),
+        radial-gradient(circle at 80% 75%, rgba(22, 163, 74, 0.08) 0%, transparent 50%);
+    }
+
+    .hero-greeting {
+      color: $cyan-700;
     }
 
     .hero-title {
-      background: linear-gradient(135deg, $dark-text 0%, $brand-accent 100%);
-      -webkit-background-clip: text;
-      -webkit-text-fill-color: transparent;
-      background-clip: text;
+      color: $light-text;
+    }
 
-      .text-primary {
-        background: linear-gradient(135deg, $brand-accent 0%, $brand-secondary 100%);
-        -webkit-background-clip: text;
-        -webkit-text-fill-color: transparent;
-        background-clip: text;
-      }
+    .hero-subtitle {
+      color: $light-text-secondary;
+    }
+
+    .hero-description {
+      color: $light-text-secondary;
     }
 
     .hero-buttons {
-      .btn-primary {
-        background: $gradient-accent;
-        color: white;
+      .btn-outline-primary {
+        border-color: rgba(15, 23, 42, 0.2);
+        color: $light-text;
 
         &:hover {
-          background: linear-gradient(135deg, $brand-accent 0%, $purple-500 100%);
+          background-color: rgba(6, 182, 212, 0.08);
+          color: $cyan-700;
+          border-color: $cyan-600;
         }
       }
 
-      .btn-outline-primary {
-        border-color: $brand-accent;
-        color: $brand-accent;
+      .btn-ghost {
+        border-color: rgba(6, 182, 212, 0.4);
+        color: $cyan-700;
 
         &:hover {
-          background-color: $brand-accent;
-          color: white;
+          background-color: rgba(6, 182, 212, 0.1);
         }
       }
     }
 
     .hero-social .social-link {
-      background-color: rgba(139, 92, 246, 0.2);
-      border-color: rgba(139, 92, 246, 0.3);
+      background-color: rgba(6, 182, 212, 0.08);
+      border-color: rgba(6, 182, 212, 0.25);
+      color: $light-text;
 
       &:hover {
-        background: $gradient-accent;
+        background: $gradient-primary;
         color: white;
-        border-color: $brand-accent;
+        border-color: transparent;
       }
+    }
+
+    .hero-scroll-indicator .scroll-arrow {
+      background-color: rgba(15, 23, 42, 0.25);
     }
   }
 }

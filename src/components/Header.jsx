@@ -24,13 +24,13 @@ const Header = () => {
   };
 
   return (
-    <nav className="navbar navbar-expand-lg navbar-dark bg-primary fixed-top">
+    <nav className="navbar navbar-expand-lg fixed-top site-navbar">
       <div className="container">
         <a className="navbar-brand fw-bold" href="#hero" onClick={(e) => {
           e.preventDefault();
           scrollToSection('#hero');
         }}>
-          Portfolio
+          <span className="brand-bracket">&lt;</span>Sajeel<span className="brand-bracket">/&gt;</span>
         </a>
         
         <button 

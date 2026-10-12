@@ -101,6 +101,7 @@ const Contact = () => {
         <div className="row">
           <div className="col-12">
             <div className="section-header text-center mb-5">
+              <span className="section-label">05. Contact</span>
               <h2 className="section-title">Get In Touch</h2>
               <p className="section-subtitle">
                 Have a project in mind or want to collaborate? I'd love to hear from you!

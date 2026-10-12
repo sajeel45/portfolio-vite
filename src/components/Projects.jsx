@@ -41,14 +41,14 @@ const Projects = () => {
       id: 7,
       title: "AllCareMatch",
       category: "fullstack",
-      description: "Healthcare platform for doctors and patients. Doctors can apply for jobs posted by patients, and patients can invite doctors directly. Designed to make finding care easier and enable direct communication for in-person meetings.",
+      description: "Healthcare marketplace connecting patients and doctors: patients post care requests, doctors apply or get invited, with in-portal chat and specialty-based matching.",
       images: [allcare1, allcare2, allcare3],
-      technologies: ["React", "Node.js", "MongoDB", "Express.js"],
+      technologies: ["React.js", "Express.js", "MongoDB", "Socket.io"],
       features: [
-        "Doctor and patient onboarding",
-        "Job posting and application",
-        "Direct invitations",
-        "In-person meeting facilitation"
+        "Patient care-request posting",
+        "Doctor application and invitation flow",
+        "In-portal real-time chat",
+        "Specialty-based doctor matching"
       ],
       highlights: {
         communication: "Direct doctor-patient contact"
@@ -57,14 +57,14 @@ const Projects = () => {
     },
     {
       id: 5,
-      title: "Lets Co Invest",
+      title: "Coinvest",
       category: "fullstack",
-      description: "Real estate investing platform where users can purchase shares of properties. Includes custom wallet functionality, deposit/withdrawal, and admin portal for management.",
+      description: "Real estate investment platform for buying and selling residential and commercial property, with a custom wallet system handling transactions, balances, and payments tied to listings and investments.",
       images: [stake1, stake2, stake3],
-      technologies: ["React", "Node.js", "MongoDB", "Express.js", "Stripe"],
+      technologies: ["Next.js", "Node.js", "MongoDB"],
       features: [
-        "Property share purchasing",
-        "Custom wallet (deposit/withdraw)",
+        "Property buying and selling",
+        "Custom wallet (balances, transactions, payments)",
         "Admin portal"
       ],
       highlights: {
@@ -74,11 +74,11 @@ const Projects = () => {
     },
     {
       id: 6,
-      title: "Lets Co Invest Mobile App",
+      title: "Coinvest Mobile App",
       category: "mobile",
-      description: "Mobile application for Lets Co Invest, developed in React Native. Allows users to invest in properties, manage their wallet, and access platform features on mobile.",
+      description: "Mobile companion app for Coinvest, built in React Native. Lets users invest in properties, manage their wallet, and access platform features on the go.",
       images: [stakeApp1, stakeApp2, stakeApp3, stakeApp4],
-      technologies: ["React Native", "Node.js", "MongoDB", "Express.js", "Stripe"],
+      technologies: ["React Native", "Node.js", "MongoDB"],
       features: [
         "Mobile property investment",
         "Wallet management",
@@ -91,16 +91,16 @@ const Projects = () => {
     },
     {
       id: 4,
-      title: "Iditech",
+      title: "Iditech Tracker",
       category: "fullstack",
-      description: "Platform for managing inventory of automotive parts. Clients can onboard, export data in various formats, and view graphical visualizations.",
+      description: "Multi-tenant garage inventory system where each company owner manages an isolated inventory, hidden from other companies on the platform, with admin-level role and inventory permissions.",
       images: [iditech1, iditech2, iditech3],
-      technologies: ["React", "Node.js", "MongoDB", "Express.js", "Chart.js"],
+      technologies: ["Next.js", "Node.js", "Express.js", "MongoDB"],
       features: [
-        "Client onboarding",
-        "Inventory management",
-        "Data export (CSV, Excel, etc.)",
-        "Graphical data visualization"
+        "Multi-tenant, isolated inventories",
+        "Admin-level role and inventory permissions",
+        "Graph-based analytics",
+        "Multi-format data export"
       ],
       highlights: {
         export: "Multi-format export",
@@ -112,13 +112,13 @@ const Projects = () => {
       id: 3,
       title: "Speedy Influencer",
       category: "fullstack",
-      description: "Social tool for influencers. Users purchase subscriptions, access a dashboard, and generate GPT-powered content for social media and affiliate marketing by simply entering their product title.",
+      description: "SaaS tool that generates ready-to-use AI content (YouTube, TikTok, Instagram, blog, product reviews) for creators and affiliate marketers via the OpenAI API, with Stripe-powered subscriptions.",
       images: [speedy1, speedy2],
-      technologies: ["React", "Node.js", "MongoDB", "Express.js", "OpenAI API"],
+      technologies: ["Next.js", "Node.js", "MongoDB", "OpenAI API", "Stripe"],
       features: [
-        "Subscription management",
-        "Dashboard for users",
-        "GPT-generated content",
+        "AI content generation (YouTube, TikTok, IG, blog)",
+        "Stripe subscription management",
+        "Creator dashboard",
         "Affiliate marketing tools"
       ],
       highlights: {
@@ -130,17 +130,16 @@ const Projects = () => {
       id: 1,
       title: "Musk Inventory System",
       category: "fullstack",
-      description: "Inventory management system for a clothing designer company. Manages stock, orders, and reporting. I also maintain and manage their software ongoing.",
+      description: "Inventory system for a fragrance business covering stock movement, purchases, sales, and analytical reporting dashboards. Maintained and managed on an ongoing basis.",
       images: [musk1, musk2, musk3],
-      technologies: ["React", "Node.js", "MongoDB", "Express.js"],
+      technologies: ["Next.js", "MongoDB"],
       features: [
-        "Inventory tracking and management",
-        "Order processing",
-        "Reporting and analytics",
-        "User management"
+        "Stock movement tracking",
+        "Purchases and sales management",
+        "Analytical reporting dashboards"
       ],
       highlights: {
-        client: "Clothing Designer Company",
+        client: "Fragrance Business",
         status: "Ongoing maintenance"
       },
       status: "Production"
@@ -182,6 +181,7 @@ const Projects = () => {
         <div className="row">
           <div className="col-12">
             <div className="section-header text-center mb-5">
+              <span className="section-label">04. Projects</span>
               <h2 className="section-title">Featured Projects</h2>
               <p className="section-subtitle">
                 Showcase of my latest work and technical achievements
@@ -216,11 +216,11 @@ const Projects = () => {
           {filteredProjects.length === 0 ? (
             <div className="col-12">
               <div className="coming-soon-card text-center p-5 my-4">
-                <div className="coming-soon-icon mb-3" style={{fontSize: '3rem', color: '#8b5cf6'}}>
+                <div className="coming-soon-icon mb-3">
                   <span role="img" aria-label="sparkles">✨</span>
                 </div>
-                <h3 className="mb-2" style={{color: '#6366f1', fontWeight: 'bold'}}>Projects Coming Soon</h3>
-                <p style={{color: '#6b7280', fontSize: '1.1rem'}}>Stay tuned! Exciting new projects for this category will be added soon.</p>
+                <h3 className="mb-2">Projects Coming Soon</h3>
+                <p>Stay tuned! Exciting new projects for this category will be added soon.</p>
               </div>
             </div>
           ) : (

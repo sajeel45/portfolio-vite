@@ -1,65 +1,66 @@
 // ==========================================
-// SCSS Variables - Purple Theme
+// SCSS Variables - Dark/Techy Theme
 // ==========================================
 
 // Bootstrap Colors (keeping some defaults)
-$primary-color: #6f42c1;
+$primary-color: #22d3ee;
 $secondary-color: #6c757d;
-$success-color: #20c997;
-$danger-color: #dc3545;
+$success-color: #00e5a0;
+$danger-color: #ff5d5d;
 $warning-color: #ffc107;
-$info-color: #0dcaf0;
+$info-color: #22d3ee;
 $light-color: #f8f9fa;
-$dark-color: #212529;
+$dark-color: #0a0e14;
 
-// Purple Brand Colors - Main Theme
-$brand-primary: #6366f1;        // Modern indigo-purple
-$brand-secondary: #8b5cf6;      // Vibrant purple
-$brand-accent: #a855f7;         // Light purple accent
-$brand-dark: #4c1d95;           // Dark purple
-$brand-light: #e0e7ff;          // Very light purple
+// Brand Colors - Main Theme (terminal cyan/green + violet accent)
+$brand-primary: #22d3ee;        // Electric cyan
+$brand-secondary: #00e5a0;      // Terminal green
+$brand-accent: #8b5cf6;         // Violet accent for gradients/highlights
+$brand-dark: #0a0e14;           // Near-black
+$brand-light: #e6fbff;          // Very light cyan tint
 
-// Additional Purple Shades
-$purple-50: #faf5ff;
-$purple-100: #f3e8ff;
-$purple-200: #e9d5ff;
-$purple-300: #d8b4fe;
-$purple-400: #c084fc;
-$purple-500: #a855f7;
-$purple-600: #9333ea;
-$purple-700: #7c3aed;
-$purple-800: #6b21a8;
-$purple-900: #581c87;
+// Additional accent shades
+$cyan-50: #ecfeff;
+$cyan-100: #cffafe;
+$cyan-200: #a5f3fc;
+$cyan-300: #67e8f9;
+$cyan-400: #22d3ee;
+$cyan-500: #06b6d4;
+$cyan-600: #0891b2;
+$cyan-700: #0e7490;
+$cyan-800: #155e75;
+$cyan-900: #164e63;
 
-// Additional Color Shades
 $green-400: #4ade80;
-$green-500: #22c55e;
+$green-500: #00e5a0;
 $green-600: #16a34a;
 $green-700: #15803d;
 
-$blue-400: #60a5fa;
-$blue-500: #3b82f6;
-$blue-600: #2563eb;
+$violet-400: #a78bfa;
+$violet-500: #8b5cf6;
+$violet-600: #7c3aed;
 
 // Light Theme Colors
-$light-bg: #ffffff;
-$light-surface: #f8fafc;
-$light-text: #1e293b;
-$light-text-secondary: #64748b;
+$light-bg: #f6f8fb;
+$light-surface: #ffffff;
+$light-text: #0f172a;
+$light-text-secondary: #475569;
 $light-border: #e2e8f0;
 
-// Dark Theme Colors - High Contrast for Better Readability
-$dark-bg: #0f172a;              // Very dark blue-gray
-$dark-surface: #1e293b;         // Dark surface
-$dark-card: #334155;            // Card background
-$dark-text: #f1f5f9;           // Light text - high contrast
-$dark-text-secondary: #cbd5e1;  // Secondary text - good contrast
-$dark-border: #475569;          // Border color
-$dark-accent: #3b82f6;          // Blue accent for dark mode
+// Dark Theme Colors - High Contrast Terminal Palette
+$dark-bg: #090d13;              // Near-black background
+$dark-surface: #0f151e;         // Dark surface
+$dark-card: #141b26;            // Card background
+$dark-card-hover: #19212e;      // Card hover background
+$dark-text: #e6edf3;            // Light text - high contrast
+$dark-text-secondary: #8b98a9;  // Secondary text - good contrast
+$dark-border: #1f2a37;          // Border color
+$dark-accent: #22d3ee;          // Cyan accent for dark mode
 
 // Typography
 $font-family-primary: 'Inter', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-$font-family-secondary: 'Poppins', 'Inter', sans-serif;
+$font-family-secondary: 'Inter', 'Segoe UI', sans-serif;
+$font-family-mono: 'JetBrains Mono', 'Fira Code', 'Courier New', monospace;
 $font-size-base: 1rem;
 $font-size-small: 0.875rem;
 $font-size-large: 1.25rem;
@@ -96,13 +97,13 @@ $box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.0
 $box-shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
 $box-shadow-xl: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
 
-// Purple shadows for branded elements
-$box-shadow-purple: 0 4px 14px 0 rgba(139, 92, 246, 0.25);
-$box-shadow-purple-lg: 0 10px 28px 0 rgba(139, 92, 246, 0.35);
+// Glow shadows for branded/accent elements
+$box-shadow-purple: 0 0 0 1px rgba(34, 211, 238, 0.15), 0 4px 20px 0 rgba(34, 211, 238, 0.15);
+$box-shadow-purple-lg: 0 0 0 1px rgba(34, 211, 238, 0.2), 0 10px 32px 0 rgba(34, 211, 238, 0.25);
 
 // Dark theme shadows
-$box-shadow-dark: 0 4px 6px -1px rgba(0, 0, 0, 0.3), 0 2px 4px -1px rgba(0, 0, 0, 0.2);
-$box-shadow-dark-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.4), 0 4px 6px -2px rgba(0, 0, 0, 0.3);
+$box-shadow-dark: 0 4px 6px -1px rgba(0, 0, 0, 0.4), 0 2px 4px -1px rgba(0, 0, 0, 0.3);
+$box-shadow-dark-lg: 0 10px 25px -3px rgba(0, 0, 0, 0.55), 0 4px 10px -2px rgba(0, 0, 0, 0.4);
 
 // Transitions
 $transition-base: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
@@ -113,3 +114,4 @@ $transition-slow: all 0.6s cubic-bezier(0.4, 0, 0.2, 1);
 $gradient-primary: linear-gradient(135deg, $brand-primary 0%, $brand-secondary 100%);
 $gradient-accent: linear-gradient(135deg, $brand-secondary 0%, $brand-accent 100%);
 $gradient-dark: linear-gradient(135deg, $dark-bg 0%, $dark-surface 100%);
+$gradient-text: linear-gradient(135deg, $brand-primary 0%, $brand-accent 100%);

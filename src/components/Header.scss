@@ -1,131 +1,151 @@
 // ==========================================
-// Header Component Styles - Purple Theme
+// Header Component Styles - Dark/Techy Theme
 // ==========================================
 
-.navbar {
-  background: $gradient-primary !important;
-  box-shadow: $box-shadow-purple;
-  backdrop-filter: blur(10px);
+.site-navbar {
+  background: rgba(9, 13, 19, 0.75);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  box-shadow: none;
   transition: $transition-base;
-  border-bottom: 1px solid rgba(139, 92, 246, 0.2);
+  border-bottom: 1px solid rgba(34, 211, 238, 0.12);
+  padding-top: 0.85rem;
+  padding-bottom: 0.85rem;
 
   .navbar-brand {
-    font-size: 1.5rem;
-    color: white !important;
-    font-weight: $font-weight-bold;
-    
-    &:hover {
-      transform: scale(1.05);
-      color: $purple-100 !important;
-    }
-  }
-
-  .nav-link {
-    font-weight: $font-weight-medium;
-    color: rgba(255, 255, 255, 0.9) !important;
-    transition: $transition-base;
-    position: relative;
-    
-    &:hover {
-      color: white !important;
-      transform: translateY(-2px);
-    }
-
-    &::after {
-      content: '';
-      position: absolute;
-      bottom: 0;
-      left: 50%;
-      width: 0;
-      height: 2px;
-      background: white;
-      transition: $transition-base;
-      transform: translateX(-50%);
-    }
-
-    &:hover::after {
-      width: 80%;
-    }
-  }
-
-  .theme-toggle {
-    border-radius: 50%;
-    width: 44px;
-    height: 44px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
+    font-family: $font-family-mono;
     font-size: 1.3rem;
+    color: $dark-text !important;
+    font-weight: $font-weight-semibold;
+    letter-spacing: 0.01em;
     transition: $transition-base;
-    background: rgba(255, 255, 255, 0.15);
-    border: 2px solid rgba(255, 255, 255, 0.2);
-    color: white;
-    
+
+    .brand-bracket {
+      color: $brand-primary;
+    }
+
     &:hover {
-      transform: rotate(15deg) scale(1.1);
-      background: rgba(255, 255, 255, 0.25);
-      box-shadow: $box-shadow-purple;
-      border-color: rgba(255, 255, 255, 0.3);
+      color: $dark-text !important;
+      transform: translateY(-1px);
+
+      .brand-bracket {
+        color: $brand-secondary;
+      }
+    }
+  }
+
+  .navbar-toggler {
+    border-color: rgba(34, 211, 238, 0.3);
+    padding: 0.35rem 0.6rem;
+
+    .navbar-toggler-icon {
+      background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='rgba(230, 237, 243, 0.9)' stroke-linecap='round' stroke-miterlimit='10' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e");
     }
 
     &:focus {
-      box-shadow: 0 0 0 3px rgba(255, 255, 255, 0.3);
-    }
-  }
-}
-
-// Dark theme header adjustments
-.dark-theme .navbar {
-  background: linear-gradient(135deg, $dark-surface 0%, $dark-card 100%) !important;
-  box-shadow: $box-shadow-dark;
-  border-bottom-color: $dark-border;
-
-  .navbar-brand {
-    color: $dark-text !important;
-
-    &:hover {
-      color: $brand-accent !important;
+      box-shadow: 0 0 0 3px rgba(34, 211, 238, 0.25);
     }
   }
 
   .nav-link {
+    font-family: $font-family-mono;
+    font-size: 0.9rem;
+    font-weight: $font-weight-medium;
     color: $dark-text-secondary !important;
+    transition: $transition-base;
+    position: relative;
+    padding: 0.5rem 0.9rem !important;
 
     &:hover {
       color: $dark-text !important;
     }
 
     &::after {
-      background: $brand-accent;
+      content: '';
+      position: absolute;
+      bottom: 0.1rem;
+      left: 50%;
+      width: 0;
+      height: 2px;
+      background: $gradient-primary;
+      transition: $transition-base;
+      transform: translateX(-50%);
+      border-radius: 2px;
+    }
+
+    &:hover::after {
+      width: calc(100% - 1.8rem);
     }
   }
 
   .theme-toggle {
-    background: rgba(139, 92, 246, 0.2);
-    border-color: rgba(139, 92, 246, 0.3);
-    color: $brand-accent;
+    border-radius: 50%;
+    width: 42px;
+    height: 42px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.1rem;
+    transition: $transition-base;
+    background: rgba(34, 211, 238, 0.1);
+    border: 1px solid rgba(34, 211, 238, 0.25);
+    color: $brand-primary;
 
     &:hover {
-      background: rgba(139, 92, 246, 0.3);
-      border-color: rgba(139, 92, 246, 0.5);
+      transform: rotate(15deg) scale(1.08);
+      background: rgba(34, 211, 238, 0.18);
+      box-shadow: $box-shadow-purple;
+      border-color: rgba(34, 211, 238, 0.4);
     }
+
+    &:focus {
+      box-shadow: 0 0 0 3px rgba(34, 211, 238, 0.25);
+    }
+  }
+}
+
+// Light theme header adjustments
+body:not(.dark-theme) .site-navbar {
+  background: rgba(255, 255, 255, 0.82);
+  border-bottom-color: $light-border;
+
+  .navbar-brand {
+    color: $light-text !important;
+  }
+
+  .nav-link {
+    color: $light-text-secondary !important;
+
+    &:hover {
+      color: $light-text !important;
+    }
+  }
+
+  .navbar-toggler .navbar-toggler-icon {
+    background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='rgba(15, 23, 42, 0.8)' stroke-linecap='round' stroke-miterlimit='10' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e");
+  }
+
+  .theme-toggle {
+    background: rgba(6, 182, 212, 0.1);
+    border-color: rgba(6, 182, 212, 0.3);
+    color: $cyan-600;
   }
 }
 
 // Mobile menu adjustments
 @media (max-width: $breakpoint-md) {
   .navbar-collapse {
-    background: rgba(0, 0, 0, 0.1);
+    background: rgba(9, 13, 19, 0.95);
     backdrop-filter: blur(10px);
     border-radius: $border-radius;
     margin-top: $spacer-sm;
     padding: $spacer-sm;
-    border: 1px solid rgba(255, 255, 255, 0.1);
+    border: 1px solid rgba(34, 211, 238, 0.15);
   }
 
-  .dark-theme .navbar-collapse {
-    background: rgba(30, 41, 59, 0.9);
-    border-color: $dark-border;
+  body:not(.dark-theme) .navbar-collapse {
+    background: rgba(255, 255, 255, 0.98);
+    border-color: $light-border;
   }
 
   .nav-link::after {

@@ -10,10 +10,10 @@ const Experience = () => {
   const experiences = [
     {
       id: 1,
-      title: "Backend / Full-Stack Contributor",
+      title: "Backend/ Full-Stack Developer",
       company: "Zysoftec",
       period: "September 2025 - Present",
-      location: "On-site",
+      location: "Remote",
       type: "Full-time",
       description: "Backend/full-stack contributor across five internal products spanning SaaS collaboration, security training, e-commerce, real-time messaging, and marketing automation.",
       projects: [
@@ -21,7 +21,8 @@ const Experience = () => {
           name: "Clasy Copilot — SaaS workspace platform",
           points: [
             "Designed and built REST APIs for organizations, workspaces, permissions, and design-canvas collaboration, supporting multi-tenant access control.",
-            "Tuned MongoDB queries and indexing on high-traffic workspace endpoints to keep response times low as concurrent usage grew."
+            "Tuned MongoDB queries and indexing on high-traffic workspace endpoints to keep response times low as concurrent usage grew.",
+            "Contributed in the development of LLM integration features, including a custom prompt-engineering system and AI-assisted content generation."
           ]
         },
         {
@@ -55,7 +56,7 @@ const Experience = () => {
     },
     {
       id: 2,
-      title: "Full-Stack Developer",
+      title: "MERN Stack Developer",
       company: "Genius Mind Zone",
       period: "August 2024 - September 2025",
       location: "On-site",

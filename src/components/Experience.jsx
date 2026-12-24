@@ -9,10 +9,25 @@ import './Experience.scss';
 const Experience = () => {
   const experiences = [
     {
+      id: 3,
+      title: "Software Engineer (Full-Stack & AI)",
+      company: "Linchpin Global",
+      period: "November 2026 - Present",
+      location: "Remote",
+      type: "Full-time",
+      description: "Building full-stack and AI-powered features, including LLM agents, RAG pipelines and chatbot experiences.",
+      responsibilities: [
+        "Build AI agents that use LLM tool calling to complete tasks across connected services.",
+        "Develop RAG pipelines and chatbot experiences that answer questions from relevant data.",
+        "Ship full-stack features with React and Node.js, from APIs to user interface."
+      ],
+      technologies: ["Node.js", "React", "LangChain", "OpenAI / LLM APIs", "RAG"]
+    },
+    {
       id: 1,
       title: "Backend/ Full-Stack Developer",
       company: "Zysoftec",
-      period: "September 2025 - Present",
+      period: "September 2025 - September 2026",
       location: "Remote",
       type: "Full-time",
       description: "Backend/full-stack contributor across five internal products spanning SaaS collaboration, security training, e-commerce, real-time messaging, and marketing automation.",

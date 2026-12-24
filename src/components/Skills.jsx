@@ -4,7 +4,7 @@ import {
   FaLaptopCode,
   FaServer,
   FaDatabase,
-  FaKey,
+  FaBrain,
   FaRobot,
   FaTools,
   FaPlug
@@ -34,9 +34,9 @@ const Skills = () => {
       skills: ["MongoDB", "Redis"]
     },
     {
-      title: "Auth & Payments",
-      icon: FaKey,
-      skills: ["Clerk", "Stripe"]
+      title: "AI Engineering",
+      icon: FaBrain,
+      skills: ["RAG", "LangChain", "AI Agents", "Chatbots", "LLM Tool / Function Calling", "Prompt Engineering", "Conversational Memory", "Web Search Grounding", "Image Generation APIs", "OAuth Integrations (Gmail, Calendar, Drive, GitHub)"]
     },
     {
       title: "AI Tools",
@@ -51,7 +51,7 @@ const Skills = () => {
     {
       title: "Integrations",
       icon: FaPlug,
-      skills: ["Twilio", "Beehiiv", "Ably", "Yusor Pay", "T-Link"]
+      skills: ["Twilio", "Beehiiv", "Ably", "Yusor Pay", "T-Link", "Clerk", "Stripe"]
     }
   ];
 
